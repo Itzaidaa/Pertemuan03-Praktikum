@@ -1,0 +1,7 @@
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\bin\Debug\P3_1_714240046_2.exe.config
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\bin\Debug\P3_1_714240046_2.exe
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\bin\Debug\P3_1_714240046_2.pdb
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\obj\Debug\P3_1_714240046_2.csproj.AssemblyReference.cache
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\obj\Debug\P3_1_714240046_2.csproj.CoreCompileInputs.cache
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\obj\Debug\P3_1_714240046_2.exe
+C:\Users\LABKOM-VOKASI\source\repos\P3_1_714240046_2\obj\Debug\P3_1_714240046_2.pdb
